@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة pysigma_pipeline_windows للغة APL
 
 مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sigma`.
